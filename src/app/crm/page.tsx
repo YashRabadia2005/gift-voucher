@@ -48,9 +48,9 @@ export default function CRMPage() {
                     <DialogTitle>Add New Vendor</DialogTitle>
                   </DialogHeader>
                   <div className="grid gap-4 py-4">
-                    <div className="grid grid-cols-4 items-center gap-4">
-                      <Label htmlFor="name" className="text-right">Name</Label>
-                      <Input id="name" className="col-span-3" />
+                    <div className="grid grid-cols-1 md:grid-cols-4 items-center gap-4">
+                      <Label htmlFor="name" className="md:text-right">Vendor Name</Label>
+                      <Input id="name" placeholder="Enter vendor name" className="md:col-span-3" />
                     </div>
                     {/* Simplified form for demo */}
                     <Button>Save Vendor</Button>

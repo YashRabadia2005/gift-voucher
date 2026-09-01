@@ -69,15 +69,15 @@ export default function WeighbridgePage() {
 
       <div className="grid gap-6 md:grid-cols-12">
         {/* Simulator Panel */}
-        <div className="md:col-span-4 space-y-6">
+        <div className="md:col-span-4 space-y-6 min-w-0">
           <Card className="border-4 border-zinc-900 overflow-hidden shadow-xl">
-            <div className="bg-zinc-900 text-center py-6 px-4">
-              <div className="text-emerald-400 font-mono text-5xl tracking-widest tabular-nums">
-                {liveWeight.toString().padStart(6, '0')} <span className="text-2xl text-zinc-500">KG</span>
+            <div className="bg-zinc-900 text-center py-6 px-2 sm:px-4">
+              <div className="text-emerald-400 font-mono text-4xl sm:text-5xl tracking-wider sm:tracking-widest tabular-nums truncate">
+                {liveWeight.toString().padStart(6, '0')} <span className="text-xl sm:text-2xl text-zinc-500">KG</span>
               </div>
               <div className="mt-2 flex items-center justify-center gap-2">
-                <div className={`w-3 h-3 rounded-full ${isStable ? 'bg-emerald-500 animate-pulse' : 'bg-red-500'}`} />
-                <span className="text-xs text-zinc-400 uppercase tracking-wider font-semibold">
+                <div className={`w-2 h-2 sm:w-3 sm:h-3 rounded-full ${isStable ? 'bg-emerald-500 animate-pulse' : 'bg-red-500'}`} />
+                <span className="text-[10px] sm:text-xs text-zinc-400 uppercase tracking-wider font-semibold">
                   {isStable ? 'Scale Stable' : 'Motion'}
                 </span>
               </div>
@@ -135,8 +135,8 @@ export default function WeighbridgePage() {
         </div>
 
         {/* Ticket Log */}
-        <div className="md:col-span-8">
-          <Card className="h-full">
+        <div className="md:col-span-8 min-w-0">
+          <Card className="h-full overflow-hidden">
             <CardHeader>
               <CardTitle>Active Tickets & Dispatch Queue</CardTitle>
             </CardHeader>

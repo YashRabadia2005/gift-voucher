@@ -15,7 +15,7 @@ import {
 } from 'lucide-react';
 import { cn } from '@/lib/utils';
 
-const navigation = [
+export const navigation = [
   { name: 'Dashboard', href: '/dashboard', icon: LayoutDashboard },
   { name: 'CRM & Vendors', href: '/crm', icon: Users },
   { name: 'Weighbridge', href: '/weighbridge', icon: Scale },
@@ -31,7 +31,7 @@ export function Sidebar() {
   const pathname = usePathname();
 
   return (
-    <div className="flex h-full w-64 flex-col border-r bg-zinc-950 text-zinc-300">
+    <div className="hidden md:flex h-full w-64 flex-col border-r bg-zinc-950 text-zinc-300">
       <div className="flex h-14 items-center border-b border-zinc-800 px-4 font-bold text-white">
         <span className="text-xl tracking-tight">ScrapPulse ERP</span>
       </div>

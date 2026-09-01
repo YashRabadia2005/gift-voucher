@@ -94,15 +94,15 @@ export default function YardPage() {
                         <DialogTitle>Physical Stock Audit: {bin.name}</DialogTitle>
                       </DialogHeader>
                       <div className="grid gap-4 py-4">
-                        <div className="grid grid-cols-4 items-center gap-4">
-                          <Label className="text-right">System Kg</Label>
-                          <div className="col-span-3 font-mono font-bold text-lg">{bin.primaryWeightKg.toLocaleString()}</div>
+                        <div className="grid grid-cols-1 md:grid-cols-4 items-center gap-4">
+                          <Label className="md:text-right">System Kg</Label>
+                          <div className="md:col-span-3 font-mono font-bold text-lg">{bin.primaryWeightKg.toLocaleString()}</div>
                         </div>
-                        <div className="grid grid-cols-4 items-center gap-4">
-                          <Label htmlFor="actual" className="text-right">Actual Kg</Label>
+                        <div className="grid grid-cols-1 md:grid-cols-4 items-center gap-4">
+                          <Label htmlFor="actual" className="md:text-right">Actual Kg</Label>
                           <Input 
                             id="actual" 
-                            className="col-span-3" 
+                            className="md:col-span-3" 
                             type="number"
                             placeholder="Enter physical weight"
                             value={actualWeight}
